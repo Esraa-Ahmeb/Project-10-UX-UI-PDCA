@@ -1,0 +1,428 @@
+
+/*  GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F6F3;
+    color: #25283A;
+    line-height: 1.7;
+}
+
+
+/* 2. COLOR VARIABLES */
+
+:root {
+    --navy: #202941;
+    --purple: #78669C;
+    --light-purple: #EAE5F2;
+    --cream: #F7F6F3;
+    --white: #FFFFFF;
+    --gray: #686C79;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+header {
+    background-color: var(--white);
+    border-bottom: 1px solid #E8E6E2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--gray);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--purple);
+}
+
+
+/* 4. HOME HERO SECTION */
+
+.hero {
+    max-width: 1200px;
+    min-height: 540px;
+    margin: auto;
+    padding: 80px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: var(--navy);
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+    display: block;
+}
+
+.hero-description {
+    color: var(--gray);
+    font-size: 16px;
+    max-width: 550px;
+    margin-bottom: 15px;
+}
+
+.arabic-text {
+    direction: rtl;
+    text-align: left;
+    color: var(--purple);
+    font-size: 14px;
+    margin-top: 12px;
+    line-height: 1.9;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+
+    background-color: var(--navy);
+    color: var(--white);
+
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: var(--purple);
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/*  5. ABOUT SECTION */
+
+.about {
+    background-color: var(--white);
+    padding: 75px 30px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:not(.subtitle) {
+    color: var(--gray);
+}
+
+.cards-container {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background-color: var(--white);
+    border: 1px solid #E9E6EF;
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 22px;
+
+    transition: 0.3s;
+}
+
+.cards-container .info-card {
+    margin-bottom: 0;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(32, 41, 65, 0.08);
+    border-color: var(--light-purple);
+}
+
+.card-number {
+    color: var(--purple);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.info-card h2,
+.info-card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.info-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.info-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--purple);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* 6. PROJECT GOALS */
+
+.goals {
+    max-width: 1000px;
+    margin: auto;
+    padding: 75px 30px;
+}
+
+.goals h2 {
+    color: var(--navy);
+    font-size: 30px;
+}
+
+.goals ul {
+    padding-left: 25px;
+    color: var(--gray);
+}
+
+.goals li {
+    margin-bottom: 12px;
+}
+
+
+/* 7. INNER PAGES */
+
+.content-page {
+    max-width: 1000px;
+    min-height: 70vh;
+    margin: auto;
+    padding: 75px 30px;
+}
+
+.content-page h1 {
+    color: var(--navy);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.content-page > p {
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.content-page .info-card {
+    margin-top: 30px;
+}
+
+
+/* 8. FOOTER */
+
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+footer p + p {
+    color: #C9C5D5;
+    margin-top: 5px;
+}
+
+
+/* 9. RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .content-page h1 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}
+
+/* USER FEEDBACK SECTION */
+
+.feedback-section {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid #E9E6EF;
+}
+
+.feedback-section h2 {
+    color: #202941;
+    margin-bottom: 12px;
+}
+
+.feedback-section p {
+    color: #686C79;
+}
+
+.feedback-section form {
+    margin-top: 25px;
+}
+
+.feedback-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #202941;
+}
+
+.feedback-section textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D8D3E2;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+}
+
+.feedback-section button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #202941;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.feedback-section button:hover {
+    background-color: #78669C;
+}
+
+#feedbackMessage {
+    margin-top: 15px;
+    color: #78669C;
+    font-weight: bold;
+}
+
